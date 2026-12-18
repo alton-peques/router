@@ -26,7 +26,7 @@ Get a key at https://openrouter.ai/settings/keys. The key is read from the envir
 
 ## Install
 
-Copy this plugin folder to `~/.cursor/plugins/local/router`, then restart Cursor or run **Developer: Reload Window**. Verify under **Customize** that the `router` and `router-usage` skills appear.
+Clone this repo, then copy the repo root to `~/.cursor/plugins/local/router`, restart Cursor or run **Developer: Reload Window**. Verify under **Customize** that the `router` and `router-usage` skills appear.
 
 Or install from the Cursor Marketplace once listed: search for **Router**.
 
@@ -45,8 +45,8 @@ Ask the agent:
 
 This plugin collects no data. It reads your OpenRouter key from the environment, calls OpenRouter's public API on your behalf, and prints results to your terminal. Nothing is stored, transmitted elsewhere, or used for training.
 
-- Privacy policy: see the repository homepage.
-- Terms: see the repository homepage.
+- Privacy policy: [PRIVACY.md](./PRIVACY.md)
+- Terms: [TERMS.md](./TERMS.md)
 
 ## License
 
