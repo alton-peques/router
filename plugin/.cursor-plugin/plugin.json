@@ -1,0 +1,29 @@
+{
+  "name": "router",
+  "displayName": "Router",
+  "version": "0.1.0",
+  "description": "Routes your work to the right skill, context, and model, and reports your OpenRouter API usage.",
+  "author": {
+    "name": "Alton Peques",
+    "email": "alton@nexuscommerce.co"
+  },
+  "homepage": "https://github.com/alton-peques/router",
+  "repository": "https://github.com/alton-peques/router",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "router",
+    "skills",
+    "model routing",
+    "openrouter",
+    "usage",
+    "context"
+  ],
+  "category": "productivity",
+  "tags": [
+    "router",
+    "dispatch",
+    "openrouter",
+    "usage-meter"
+  ]
+}
